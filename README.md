@@ -39,6 +39,19 @@ npm run dev
 
 Open [http://localhost:8443](http://localhost:8443) in your browser.
 
+### Live URL (GitHub Pages)
+
+Your repo includes a GitHub Actions workflow that deploys on every push to `main`.
+
+1. Push code to GitHub
+2. In the repo, go to **Settings → Pages**
+3. Under **Build and deployment → Source**, select **GitHub Actions**
+4. Wait 1–2 minutes for the workflow to finish
+
+Live site:
+
+**https://galpha223.github.io/ecowatt-ai/**
+
 ### Production Build
 
 ```bash

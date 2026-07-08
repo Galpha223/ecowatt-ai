@@ -9,7 +9,11 @@ const isFigmaSandbox = process.env.FIGMA === '1' || process.env.FIGMA === 'true'
 
 // Vite config — https://vitejs.dev/config/
 export default defineConfig({
-  base: process.env.FIGMA_PUBLIC_URL ? `${process.env.FIGMA_PUBLIC_URL}/` : '/',
+  base: process.env.FIGMA_PUBLIC_URL
+    ? `${process.env.FIGMA_PUBLIC_URL}/`
+    : process.env.GITHUB_PAGES === 'true'
+      ? '/ecowatt-ai/'
+      : '/',
   plugins: [
     react(),
     tailwindcss(),
