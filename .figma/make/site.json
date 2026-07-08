@@ -1,0 +1,8 @@
+{
+  "title": "EcoWatt AI",
+  "description": "AI-powered energy forecasting, solar ROI calculator, and carbon impact tracker for Indian households and businesses.",
+  "language": "en",
+  "robots": {
+    "index": true
+  }
+}
